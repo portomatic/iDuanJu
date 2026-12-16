@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   ios-ui:
-    runs-on: macos-15
+    runs-on: macarm-macos-15
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -91,7 +91,7 @@ jobs:
             android/app/build/reports/androidTests/
             android/app/build/outputs/androidTest-results/
   sources:
-    runs-on: macos-15
+    runs-on: macarm-macos-15
     timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
